@@ -1,0 +1,6 @@
+python
+pytorch
+scikit-learn
+NLTK
+streamlit
+JSON
